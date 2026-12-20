@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "tmdb": {
+      "command": "./scripts/run-server.sh",
+      "args": [],
+      "note": "Screenward local MCP server (compatible tmdb identifier). The launcher reads TMDB_API_KEY from the environment or from the repo .env file."
+    }
+  }
+}

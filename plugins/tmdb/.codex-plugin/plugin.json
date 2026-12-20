@@ -1,0 +1,42 @@
+{
+  "name": "tmdb",
+  "version": "1.0.0",
+  "description": "Screenward movie and TV discovery, watch planning, and availability through the compatible local TMDB MCP server.",
+  "author": {
+    "name": "Laksh-star",
+    "url": "https://github.com/Laksh-star"
+  },
+  "homepage": "https://github.com/OllieKnight31/screenward",
+  "repository": "https://github.com/OllieKnight31/screenward",
+  "license": "MIT",
+  "keywords": [
+    "tmdb",
+    "movies",
+    "tv",
+    "mcp",
+    "entertainment",
+    "screenward"
+  ],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Screenward",
+    "shortDescription": "Movie and TV discovery, watch planning, and streaming availability",
+    "longDescription": "Use Screenward to discover movies and TV, plan a watch party or TV binge, manage caller-owned watchlist inputs, and compare regional streaming coverage through 27 MCP tools. The plugin ID remains tmdb for compatibility.",
+    "developerName": "Laksh-star",
+    "category": "Entertainment",
+    "capabilities": [
+      "Interactive",
+      "Read"
+    ],
+    "websiteURL": "https://github.com/OllieKnight31/screenward",
+    "defaultPrompt": [
+      "What movies are trending this week?",
+      "Find sci-fi movies from 2023 rated above 7",
+      "Where can I watch Inception in India?"
+    ],
+    "brandColor": "#0F766E",
+    "composerIcon": "./assets/tmdb.svg",
+    "logo": "./assets/tmdb.svg",
+    "screenshots": []
+  }
+}
